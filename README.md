@@ -1,7 +1,5 @@
 ﻿# streamingNotificationBot
 
-## Discord Bot
-
 Kickという配信プラットフォームで、特定の配信者が配信を開始した際にDiscordサーバーへ通知するBotを制作しました。
 
 ### API連携
